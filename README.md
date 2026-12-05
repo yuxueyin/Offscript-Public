@@ -28,8 +28,8 @@
 ### 控制中心与自由磁贴
 ![控制中心与自由磁贴](./assets/04-control-center.png)
 
-### 音量上岛与侧边音量样式
-![音量上岛与侧边音量样式](./assets/05-volume-style.png)
+### 侧边音量样式
+![侧边音量样式](./assets/05-volume-style.png)
 
 ---
 
